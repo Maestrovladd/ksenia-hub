@@ -28,3 +28,12 @@
 
 ## Стоп-критерии
 Чужой персонаж вместо Ксюши, изменённая внешность, непроверенные цены/сроки/кейсы/регалии/обещания похудения, копия внешнего дизайна, битые ассеты, нечитаемый текст, отсутствие реального мобильного QA или неработающий CTA. При любом стопе статус «готово» запрещён.
+
+## Project Codex skills (репозиторий)
+При релевантных задачах используй соответствующие SKILL.md, не только общий AGENTS:
+- [.agents/skills/ksenia-brand-strategy/SKILL.md](.agents/skills/ksenia-brand-strategy/SKILL.md)
+- [.agents/skills/ksenia-art-direction/SKILL.md](.agents/skills/ksenia-art-direction/SKILL.md)
+- [.agents/skills/ksenia-typography/SKILL.md](.agents/skills/ksenia-typography/SKILL.md)
+- [.agents/skills/ksenia-photo-integrity/SKILL.md](.agents/skills/ksenia-photo-integrity/SKILL.md)
+- [.agents/skills/ksenia-website-ux-qa/SKILL.md](.agents/skills/ksenia-website-ux-qa/SKILL.md)
+Skills работают в границах репозитория и не означают установки на весь аккаунт. Если в конкретной среде автоматическое обнаружение навыков не сработало, открой нужный SKILL.md явно.
